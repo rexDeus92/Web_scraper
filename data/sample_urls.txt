@@ -1,0 +1,15 @@
+# Web Scraper - Sample URLs
+# Add your target product page URLs below (one per line)
+# Lines starting with # are ignored
+
+# Example URLs (replace with actual product pages you want to scrape)
+# These are practice sites - replace with your target e-commerce URLs
+
+# Books to Scrape (practice e-commerce site)
+https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html
+https://books.toscrape.com/catalogue/sharp-objects_1001/index.html
+https://books.toscrape.com/catalogue/in-her-wake_1002/index.html
+
+# Add your own URLs here:
+# https://example.com/product1
+# https://example.com/product2
